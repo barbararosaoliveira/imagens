@@ -20,6 +20,7 @@ https://barbararosaoliveira.github.io/imagens/2026/running-day/3.jpg
 2025/
   wall-of-femme-2025/
 2026/
+  alliance-games-2026/
   celebration-of-earth-day/
   eunice-odyssey/
   eunice-playlist/
