@@ -823,5 +823,19 @@
         "url": "https://barbararosaoliveira.github.io/imagens/2026/volunteering-camp-kalamata-july-2026/screenshot-2026-09-23-144027.jpg"
       }
     ]
+  },
+  {
+    "ano": "2026",
+    "slug": "week-of-languages-2026",
+    "nome": "Week of Languages 2026",
+    "ficheiros": [
+      {
+        "nome_original": "frame aos 48s do vídeo 'EUNICE Language Festival' (BTU)",
+        "caminho": "2026/week-of-languages-2026/language-festival-2026-video-frame.jpg",
+        "tipo": "imagem",
+        "url": "https://barbararosaoliveira.github.io/imagens/2026/week-of-languages-2026/language-festival-2026-video-frame.jpg",
+        "fonte": "https://www.youtube.com/watch?v=ciXilwB6W_4&t=48s"
+      }
+    ]
   }
 ]

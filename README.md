@@ -30,6 +30,7 @@ https://barbararosaoliveira.github.io/imagens/2026/running-day/3.jpg
   running-day/
   volunteering-camp-green-makers-umons-uphf/
   volunteering-camp-kalamata-july-2026/
+  week-of-languages-2026/
 ```
 
 O [manifest.json](manifest.json) lista todos os álbuns e ficheiros, com o nome original, o caminho e o URL público de cada um:
